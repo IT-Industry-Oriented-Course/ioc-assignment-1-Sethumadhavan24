@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-* 
+
+# Byte-compiled / Logs
+*.log
+logs/
+pytest_cache/
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage.xml
+htmlcov/
+
+# Secrets
+.env*
+secrets.json
+
+# Node
+node_modules/
+
+# Misc
+*.sqlite3
